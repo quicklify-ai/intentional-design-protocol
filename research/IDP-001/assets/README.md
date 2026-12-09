@@ -1,5 +1,5 @@
 # Experimental assets
 
-Four Gemini-generated WebP stimuli received on 2026-12-09. See [run-log.md](run-log.md) for provenance, file hashes, dimensions, manipulation review and limitations.
+Four Gemini-generated JPEG stimuli were archived on 2026-12-09: [A.jpeg](A.jpeg), [B.jpeg](B.jpeg), [C.jpeg](C.jpeg), and [D.jpeg](D.jpeg). These are the canonical repository assets. See [run-log.md](run-log.md) for verified repository file hashes, dimensions, provenance, the earlier chat representations, visual QA and limitations.
 
-The original files A.webp, B.webp, C.webp and D.webp are not yet committed; archive them unchanged and verify their hashes. No edits or public publication were performed during intake. Do not include third-party advertising examples or private participant material.
+No edits or public publication were performed by the intake reviewer. Do not include third-party advertising examples or private participant material.

@@ -17,4 +17,4 @@ Investigate perceived visual quality in AI-assisted small-business advertising, 
 - [Observations](observations.md)
 - [Findings](findings.md)
 
-Boundaries: existing tools; four initial images; one initial Facebook discussion; proposed seven-day observation window. No new infrastructure or incremental spend planned. No audience results yet. Public release and licensing remain undecided. Binary assets pending Git archival.
+Boundaries: existing tools; four initial images; one initial Facebook discussion; proposed seven-day observation window. No new infrastructure or incremental spend planned. No audience results yet. Public release and licensing remain undecided. Four canonical JPEG assets archived; repository byte hashes recorded.

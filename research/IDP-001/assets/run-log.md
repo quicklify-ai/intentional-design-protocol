@@ -8,11 +8,24 @@ Date received: 2026-12-09. Operator: Darren Ross. Visual and file review: ChatGP
 - Interface: Gemini / Auto; routed generator: Nano Banana 3 (operator-reported label; exact backend version and settings not independently verified).
 - Intended prompt set: [prompts.md](../prompts.md), blob c00c5381d7a7a63acb19bfc50a5d0152c457b1b8 at parent commit d67b39b55aede57d619f5ad72fada9065d234834.
 - Four separate fresh chats, exact submitted prompt text, identical input logo or absence thereof, attempt numbers and rejection history were prescribed but are not independently confirmed. Record any deviations if supplied by operator. Do not claim reproducibility of unobserved steps.
-- Received files: A.webp, B.webp, C.webp, D.webp, in the condition order specified in prompts.md. No edits performed during intake.
+- ChatGPT received WebP representations named A.webp through D.webp in condition order. The operator subsequently confirmed the local files and GitHub files have .jpeg extensions. The repository JPEGs are the canonical archived stimuli. No edits were performed by the intake reviewer; the reason for the format change in the chat representation is not independently established.
 
 ## File verification
 
-All four supplied files decode as RGB WebP, 2048 x 2048, square. Requested dimensions were 1080 x 1080; actual resolution differs but is identical across conditions. Retain source resolution rather than resampling original stimuli.
+Canonical JPEGs were archived by the operator in commit 81b89119e81cd7867cf443ef78d75b9855ea3ced. All four binary files were retrieved from that commit, and their SHA-256 hashes were calculated from the returned bytes. JPEG frame headers identify all four as 2048 x 2048 with three components, and all have JPEG end markers. A complete pixel decode and local-to-GitHub byte comparison were not performed. Requested dimensions were 1080 x 1080; actual dimensions are consistent across the four. Retain original archived bytes.
+
+### Canonical repository assets
+
+| File | Bytes | SHA-256 | Git blob SHA-1 |
+|---|---:|---|---|
+| A.jpeg | 1719475 | bf070db20a4cc07812220e36e662987a65f35c074d941b11e6ba004f518de410 | 7db918aec37b348af1dcd1a95122f5147b8c5ac4 |
+| B.jpeg | 1271285 | fb12026c58a78843594a2c27b9574e89e49e2a86125eeac4a68f088c43e76b24 | 44457d00aa72f00aaf2148d070ff2cbd529c4586 |
+| C.jpeg | 1512885 | bc8820ab3c1c96cd2eb926ed390c4551e66e103aec0bc5c6a8e26d20762a00e6 | 1e2f4c9f2f893b59d30552ff283cd46d400db996 |
+| D.jpeg | 813644 | a21681e406a461fa1bce590064baeaaba294652ebeac2727c20e3fc9f11b79cb | 4729e0a2f59734ee4e4cc1391600310ba4a7e835 |
+
+### Earlier ChatGPT review representations (noncanonical)
+
+The earlier intake recorded these 2048 x 2048 WebP representations. Their hashes apply only to the files delivered in the chat, not the repository JPEGs. They are retained here for audit continuity.
 
 | File | Bytes | SHA-256 | Git blob SHA-1 |
 |---|---:|---|---|
@@ -21,7 +34,7 @@ All four supplied files decode as RGB WebP, 2048 x 2048, square. Requested dimen
 | C.webp | 71626 | 3166f63ee90c0848ce3c51cf2e854a6c5c1b2452f52303d92cab2b82b8ab807b | d61078fc2ab7e07cf55f43c53dfd8ae0859591bc |
 | D.webp | 37558 | f1a4323f34ed53b9b6c2eb3e96dc9590e28dcee358ecf13dc8007051a5e80563 | 264c7cc60fcdc30dd5c5b9dc9f1f20a97fbf3baf |
 
-Binary assets are present in the conversation but not yet in Git. The available Git connector accepts base64 blobs, but the attached original bytes cannot be transferred directly from the local runtime into that connector with the available tools. Commit the original WebP files under assets/ and verify against this manifest when a suitable transfer path is available.
+The four canonical JPEGs are now archived in Git. The earlier binary-transfer blocker is closed. No additional WebP upload is needed. Visual QA below was performed on the chat representations; pixel equivalence to the archived JPEGs has not been independently checked.
 
 ## Visual QA (reviewer judgment, not participant evidence)
 
