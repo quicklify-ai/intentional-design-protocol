@@ -1,29 +1,39 @@
 # Intentional Design Protocol (IDP)
 
-**Status:** private working draft; version 0.1.0-draft; initialized 2026-12-09.
+**Status:** early-stage initiative; private working draft.
 
-An open, model-independent approach to helping people without formal design training create distinctive, purposeful AI-assisted visual content. The intended result is better communication, not concealment of AI involvement or a single preferred aesthetic.
+What if AI could create new economic opportunities for designers rather than diminish them?
+
+IDP brings designers and engineers together to improve the quality and intentionality of AI-assisted visual content. Darren Ross, the initiator, is an engineer, not a designer. Design expertise and engineering expertise are complementary.
+
+## The idea
+
+- Designers contribute their expertise to an evolving, model-independent design protocol.
+- Engineers develop ways for AI systems to apply that expertise.
+- Businesses and individuals can express interest in financially supporting the initiative because they see value in better design and design governance.
+- The goal is to create opportunities to reward designers for their contributions.
+
+Funding and compensation are proposals, not established benefits. No funding mechanism or payment commitment exists yet. Contributors should help shape how the initiative develops, including how contributions are recognized and potentially rewarded.
+
+## Participate
+
+Interested designers, engineers, businesses and individuals can contact Darren through the original Facebook discussion or [Quicklify's contact page](https://quicklify.ai/contact/). Tell us what you would like to contribute, what problems you would like to solve, or whether you would consider supporting the initiative. No GitHub knowledge is required.
+
+Community interest will guide the next steps. No dedicated platform or new infrastructure is planned at this stage.
 
 ## Start here
 
-- [PROTOCOL.md](PROTOCOL.md): canonical AI-readable working protocol.
-- [CHANGELOG.md](CHANGELOG.md): revision history and reasons for changes.
-- [Research IDP-001](research/IDP-001/README.md): exploratory study of perceived AI slop and visual design.
-- [Experimental prompts](research/IDP-001/prompts.md): proposed four-condition Gemini study.
-- [Independent Grok assignment](research/IDP-001/contributions/grok-assignment.md): ready for human dispatch.
+- [PROTOCOL.md](PROTOCOL.md): provisional AI-readable working protocol. Supply it alongside a creative brief and ask your AI system to apply it, not copy a fixed visual style.
+- [Research IDP-001](research/IDP-001/README.md): exploratory study of perceived AI slop and visual design, including Gemini stimuli and Grok research.
+- [Findings](research/IDP-001/findings.md): initial audience experiment outcome.
+- [CHANGELOG.md](CHANGELOG.md): revision history.
 
-## Intended use
+## Research principles
 
-Supply the contents of PROTOCOL.md to your preferred AI system along with a business or creative brief, or point a system with authorized repository access to the document. Ask it to apply the protocol, not copy a fixed visual style. While this repository is private, public raw URLs are not available to unauthenticated models.
+We follow the [Open Inquiry Constitution](https://raw.githubusercontent.com/open-inquiry/open-inquiry-constitution/main/CONSTITUTION.md) as methodological guidance. Hypotheses and provisional design heuristics are not established findings. Independent contributions, disagreement and counterexamples are welcome; model agreement is not empirical validation. Funding does not purchase conclusions.
 
-## Research and governance
-
-We follow the [Open Inquiry Constitution](https://raw.githubusercontent.com/open-inquiry/open-inquiry-constitution/main/CONSTITUTION.md) as methodological guidance. Hypotheses and provisional design heuristics are not established findings. Independent contributions, disagreement and counterexamples are welcome; model agreement is not empirical validation.
-
-The project originates with Darren Ross (human research lead) and Quicklify, with ChatGPT contributing initial synthesis and documentation. Gemini is planned for visual generation; Grok is planned for independent cultural research. Their results have not yet been received.
-
-No third-party advertisements or private discussions should be published in this repository without appropriate authorization. Public research reporting should minimize personal data and preserve attribution of human and AI contributions.
+The project originates with Darren Ross and Quicklify, with ChatGPT contributing synthesis and documentation, Gemini visual generation, and Grok independent cultural research. Preserve attribution and avoid publishing private discussions or third-party advertisements without appropriate authorization.
 
 ## Release status
 
-Private draft. Public release and licensing are deferred to the human maintainer; no open-source license has yet been selected. No publication, paid promotion or new infrastructure is authorized by this repository initialization.
+Private draft. Public release and licensing remain subject to maintainer approval; no open-source license has yet been selected. Public raw URLs are not available while the repository is private.
