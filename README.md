@@ -4,7 +4,7 @@
 
 What if AI could create new economic opportunities for designers rather than diminish them?
 
-IDP brings designers and engineers together to improve the quality and intentionality of AI-assisted visual content. Darren Ross, the initiator, is an engineer, not a designer. Design expertise and engineering expertise are complementary.
+IDP brings designers and engineers together to improve the quality and intentionality of AI-assisted visual content. The initiative was started by an engineer, not a designer. Design expertise and engineering expertise are complementary.
 
 ## The idea
 
@@ -17,7 +17,7 @@ Funding and compensation are proposals, not established benefits. No funding mec
 
 ## Participate
 
-Interested designers, engineers, businesses and individuals can contact Darren through the original Facebook discussion or [Quicklify's contact page](https://quicklify.ai/contact/). Tell us what you would like to contribute, what problems you would like to solve, or whether you would consider supporting the initiative. No GitHub knowledge is required.
+Interested designers, engineers, businesses and individuals can contact Quicklify through the Facebook discussion or [Quicklify's contact page](https://quicklify.ai/contact/). Tell us what you would like to contribute, what problems you would like to solve, or whether you would consider supporting the initiative. No GitHub knowledge is required.
 
 Community interest will guide the next steps. No dedicated platform or new infrastructure is planned at this stage.
 
@@ -32,7 +32,7 @@ Community interest will guide the next steps. No dedicated platform or new infra
 
 We follow the [Open Inquiry Constitution](https://raw.githubusercontent.com/open-inquiry/open-inquiry-constitution/main/CONSTITUTION.md) as methodological guidance. Hypotheses and provisional design heuristics are not established findings. Independent contributions, disagreement and counterexamples are welcome; model agreement is not empirical validation. Funding does not purchase conclusions.
 
-The project originates with Darren Ross and Quicklify, with ChatGPT contributing synthesis and documentation, Gemini visual generation, and Grok independent cultural research. Preserve attribution and avoid publishing private discussions or third-party advertisements without appropriate authorization.
+The project is an initiative of Quicklify, with ChatGPT contributing synthesis and documentation, Gemini visual generation, and Grok independent cultural research. Preserve attribution and avoid publishing private discussions or third-party advertisements without appropriate authorization.
 
 ## Release status
 
