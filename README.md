@@ -1,6 +1,6 @@
 # Intentional Design Protocol (IDP)
 
-**Status:** early-stage initiative; private working draft.
+**Status:** early-stage initiative; public working draft.
 
 What if AI could create new economic opportunities for designers rather than diminish them?
 
@@ -36,4 +36,4 @@ The project is an initiative of Quicklify, with ChatGPT contributing synthesis a
 
 ## Release status
 
-Private draft. Public release and licensing remain subject to maintainer approval; no open-source license has yet been selected. Public raw URLs are not available while the repository is private.
+Public working draft. No open-source license has yet been selected. Public visibility does not itself grant an open-source license.
