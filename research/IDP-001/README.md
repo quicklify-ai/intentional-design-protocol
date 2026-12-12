@@ -17,4 +17,6 @@ Investigate perceived visual quality in AI-assisted small-business advertising, 
 - [Observations](observations.md)
 - [Findings](findings.md)
 
-Boundaries: existing tools; four initial images; one initial Facebook discussion; proposed seven-day observation window. No new infrastructure or incremental spend planned. No participant responses reported as of 2026-12-10; see findings. The proposed observation window has not elapsed. Public release and licensing remain undecided. Four canonical JPEG assets archived; repository byte hashes recorded.
+Boundaries: existing tools; four initial images; one initial Facebook discussion; proposed seven-day observation window. No new infrastructure or incremental spend planned. No participant responses reported as of 2026-12-10; see findings. The proposed observation window has not elapsed. Four canonical JPEG assets archived; repository byte hashes recorded.
+
+Licensing update, 2026-12-12: this is a public working draft. Original written material is licensed under CC BY 4.0, with research images, branding and third-party material excluded; see [LICENSING.md](../../LICENSING.md). This update does not change the dated research observations above.

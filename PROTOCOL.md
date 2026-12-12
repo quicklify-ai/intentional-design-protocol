@@ -31,3 +31,15 @@ An optional 0–4 score per dimension is an exploratory heuristic, not a validat
 
 ## Limits and revision
 These are provisional heuristics. Audience, culture, medium and brand may justify exceptions. Document the rationale rather than enforce uniformity. Evidence of better outcomes from alternative approaches should lead to revision. See research/IDP-001 for the initial inquiry.
+
+---
+
+## License and attribution
+
+Original protocol text by **Quicklify and contributors**, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent the contributors hold the relevant rights. When sharing or adapting the licensed text, preserve attribution and required notices, link to the license and indicate changes as its terms require.
+
+[Source document](https://github.com/quicklify-ai/intentional-design-protocol/blob/main/PROTOCOL.md) · [Scope and exclusions](https://github.com/quicklify-ai/intentional-design-protocol/blob/main/LICENSING.md) · [Full license, including warranty disclaimer](https://github.com/quicklify-ai/intentional-design-protocol/blob/main/LICENSE)
+
+Applying this method does not by itself license independently created outputs under CC BY 4.0. Research images, branding and third-party material have separate terms as described in the scope notice.
+
+Licensing notice added 2026-12-12. The protocol method and version are unchanged.

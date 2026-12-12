@@ -36,4 +36,12 @@ The project is an initiative of Quicklify, with ChatGPT contributing synthesis a
 
 ## Release status
 
-Public working draft. No open-source license has yet been selected. Public visibility does not itself grant an open-source license.
+Public working draft. The protocol remains `0.1.0-draft`: provisional and unvalidated.
+
+## License
+
+The original protocol text, prompts and project documentation by Quicklify and contributors are available under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), to the extent the contributors hold the relevant rights.
+
+Research images, logos and other brand artwork, trademark rights and third-party material are excluded from that grant. Existing licenses and attribution notices remain applicable. See [LICENSING.md](LICENSING.md) for the scope and exclusions, [LICENSE](LICENSE) for the complete legal text, and [CONTRIBUTING.md](CONTRIBUTING.md) for contribution terms.
+
+Applying IDP's methods does not by itself put independently created outputs under this license. Reusing or adapting the licensed text remains subject to its terms.
